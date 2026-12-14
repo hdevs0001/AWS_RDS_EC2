@@ -6,7 +6,7 @@
 
 // ✅ Step 1: Apna RDS Endpoint yahan paste karen
 //    Example: mydb.abc123xyz.us-east-1.rds.amazonaws.com
-define('DB_HOST', 'database-1.c566gagg24w6.eu-north-1.rds.amazonaws.com');
+define('DB_HOST', 'database-1.cjg00g6i4k8d.ap-south-1.rds.amazonaws.com');
 
 // ✅ Step 2: RDS ka Port (MySQL ke liye default: 3306)
 define('DB_PORT', '3306');
